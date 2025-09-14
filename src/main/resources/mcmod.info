@@ -1,0 +1,14 @@
+[
+{
+  "modid": "ping",
+  "name": "Ping",
+  "description": "What's your ping right now?",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "https://github.com/eofitg/Ping",
+  "updateUrl": "https://github.com/eofitg/Ping/releases",
+  "authorList": ["eofitg"],
+  "credits": "",
+  "logoFile": ""
+}
+]
